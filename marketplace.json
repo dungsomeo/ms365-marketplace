@@ -1,0 +1,11 @@
+{
+  "name": "ms365-marketplace",
+  "owner": { "name": "haitn" },
+  "plugins": [
+    {
+      "name": "ms365",
+      "source": "./plugins/ms365",
+      "description": "MCP kết nối Microsoft 365 (Outlook, Lịch, OneDrive/SharePoint, Teams) qua Microsoft Graph."
+    }
+  ]
+}
